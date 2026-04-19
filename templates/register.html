@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+</head>
+<body>
+    <h2>Ro‘yxatdan o‘tish</h2>
+
+    <form method="post">
+        {% csrf_token %}
+
+        {{ form.non_field_errors }}
+
+        <p>Username: {{ form.username }}</p>
+        <p>Email: {{ form.email }}</p>
+        <p>Phone: {{ form.phone_number }}</p>
+        <p>Password: {{ form.password }}</p>
+        <p>Confirm Password: {{ form.password_confirm }}</p>
+
+        <button type="submit">Register</button>
+    </form>
+</body>
+</html>
